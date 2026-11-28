@@ -1,0 +1,355 @@
+{
+  "days": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri"
+  ],
+  "periods": [
+    "9:00",
+    "10:00",
+    "11:00",
+    "13:00",
+    "14:00",
+    "15:00"
+  ],
+  "lunch_after": 2,
+  "rooms": [
+    {
+      "id": "R101",
+      "capacity": 70,
+      "kind": "lecture"
+    },
+    {
+      "id": "R102",
+      "capacity": 60,
+      "kind": "lecture"
+    },
+    {
+      "id": "R201",
+      "capacity": 40,
+      "kind": "lecture"
+    },
+    {
+      "id": "LAB1",
+      "capacity": 40,
+      "kind": "lab"
+    },
+    {
+      "id": "LAB2",
+      "capacity": 60,
+      "kind": "lab"
+    }
+  ],
+  "sections": [
+    {
+      "id": "CSE-A",
+      "size": 60
+    },
+    {
+      "id": "CSE-B",
+      "size": 55
+    },
+    {
+      "id": "ECE-A",
+      "size": 38
+    }
+  ],
+  "faculty": [
+    {
+      "id": "F1",
+      "name": "Dr. Meera Iyer",
+      "unavailable_days": [
+        "Fri"
+      ],
+      "unavailable_slots": [
+        [
+          "Mon",
+          0
+        ],
+        [
+          "Tue",
+          0
+        ]
+      ]
+    },
+    {
+      "id": "F2",
+      "name": "Dr. Arjun Rao",
+      "unavailable_days": [
+        "Mon"
+      ],
+      "unavailable_slots": [
+        [
+          "Wed",
+          5
+        ],
+        [
+          "Thu",
+          5
+        ]
+      ]
+    },
+    {
+      "id": "F3",
+      "name": "Prof. Kavya Menon",
+      "unavailable_days": [
+        "Wed"
+      ],
+      "unavailable_slots": [
+        [
+          "Fri",
+          4
+        ],
+        [
+          "Fri",
+          5
+        ]
+      ]
+    },
+    {
+      "id": "F4",
+      "name": "Dr. Suresh Pillai",
+      "unavailable_days": [
+        "Tue"
+      ],
+      "unavailable_slots": [
+        [
+          "Thu",
+          0
+        ]
+      ]
+    },
+    {
+      "id": "F5",
+      "name": "Dr. Rahul Nair",
+      "unavailable_days": [
+        "Thu"
+      ],
+      "unavailable_slots": []
+    },
+    {
+      "id": "F6",
+      "name": "Dr. Lakshmi Das",
+      "unavailable_days": [
+        "Mon"
+      ],
+      "unavailable_slots": [
+        [
+          "Fri",
+          3
+        ],
+        [
+          "Fri",
+          4
+        ],
+        [
+          "Fri",
+          5
+        ]
+      ]
+    },
+    {
+      "id": "F7",
+      "name": "Dr. Vikram Sethi",
+      "unavailable_days": [
+        "Tue"
+      ],
+      "unavailable_slots": [
+        [
+          "Wed",
+          5
+        ]
+      ]
+    }
+  ],
+  "courses": [
+    {
+      "id": "A-DS",
+      "name": "Data Structures",
+      "section": "CSE-A",
+      "faculty": "F1",
+      "kind": "theory",
+      "per_week": 4
+    },
+    {
+      "id": "A-LA",
+      "name": "Linear Algebra",
+      "section": "CSE-A",
+      "faculty": "F2",
+      "kind": "theory",
+      "per_week": 4
+    },
+    {
+      "id": "A-PY",
+      "name": "Python Programming",
+      "section": "CSE-A",
+      "faculty": "F3",
+      "kind": "theory",
+      "per_week": 4
+    },
+    {
+      "id": "A-BE",
+      "name": "Basic Electrical",
+      "section": "CSE-A",
+      "faculty": "F4",
+      "kind": "theory",
+      "per_week": 4
+    },
+    {
+      "id": "A-DM",
+      "name": "Discrete Maths",
+      "section": "CSE-A",
+      "faculty": "F5",
+      "kind": "theory",
+      "per_week": 4
+    },
+    {
+      "id": "A-EN",
+      "name": "Technical English",
+      "section": "CSE-A",
+      "faculty": "F6",
+      "kind": "theory",
+      "per_week": 4,
+      "fixed": [
+        [
+          "Wed",
+          0
+        ]
+      ]
+    },
+    {
+      "id": "A-DSL",
+      "name": "Data Structures Lab",
+      "section": "CSE-A",
+      "faculty": "F1",
+      "kind": "lab",
+      "per_week": 1
+    },
+    {
+      "id": "B-DS",
+      "name": "Data Structures",
+      "section": "CSE-B",
+      "faculty": "F5",
+      "kind": "theory",
+      "per_week": 4
+    },
+    {
+      "id": "B-LA",
+      "name": "Linear Algebra",
+      "section": "CSE-B",
+      "faculty": "F2",
+      "kind": "theory",
+      "per_week": 4
+    },
+    {
+      "id": "B-PY",
+      "name": "Python Programming",
+      "section": "CSE-B",
+      "faculty": "F3",
+      "kind": "theory",
+      "per_week": 4
+    },
+    {
+      "id": "B-PH",
+      "name": "Engineering Physics",
+      "section": "CSE-B",
+      "faculty": "F6",
+      "kind": "theory",
+      "per_week": 4
+    },
+    {
+      "id": "B-DM",
+      "name": "Discrete Maths",
+      "section": "CSE-B",
+      "faculty": "F1",
+      "kind": "theory",
+      "per_week": 4
+    },
+    {
+      "id": "B-EN",
+      "name": "Technical English",
+      "section": "CSE-B",
+      "faculty": "F7",
+      "kind": "theory",
+      "per_week": 4,
+      "fixed": [
+        [
+          "Wed",
+          0
+        ]
+      ]
+    },
+    {
+      "id": "B-PYL",
+      "name": "Python Lab",
+      "section": "CSE-B",
+      "faculty": "F3",
+      "kind": "lab",
+      "per_week": 1
+    },
+    {
+      "id": "C-SS",
+      "name": "Signals and Systems",
+      "section": "ECE-A",
+      "faculty": "F7",
+      "kind": "theory",
+      "per_week": 4
+    },
+    {
+      "id": "C-MA",
+      "name": "Calculus",
+      "section": "ECE-A",
+      "faculty": "F2",
+      "kind": "theory",
+      "per_week": 4
+    },
+    {
+      "id": "C-DE",
+      "name": "Digital Electronics",
+      "section": "ECE-A",
+      "faculty": "F4",
+      "kind": "theory",
+      "per_week": 4
+    },
+    {
+      "id": "C-PH",
+      "name": "Engineering Physics",
+      "section": "ECE-A",
+      "faculty": "F6",
+      "kind": "theory",
+      "per_week": 4
+    },
+    {
+      "id": "C-NT",
+      "name": "Network Theory",
+      "section": "ECE-A",
+      "faculty": "F4",
+      "kind": "theory",
+      "per_week": 4
+    },
+    {
+      "id": "C-EN",
+      "name": "Technical English",
+      "section": "ECE-A",
+      "faculty": "F1",
+      "kind": "theory",
+      "per_week": 4,
+      "fixed": [
+        [
+          "Thu",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "C-DEL",
+      "name": "Digital Electronics Lab",
+      "section": "ECE-A",
+      "faculty": "F7",
+      "kind": "lab",
+      "per_week": 1
+    }
+  ]
+}

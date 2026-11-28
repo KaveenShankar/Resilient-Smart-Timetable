@@ -1,0 +1,40 @@
+session,course,course_name,section,faculty,day,start,periods,room
+A-BE-1,A-BE,Basic Electrical,CSE-A,Dr. Suresh Pillai,Fri,14:00,1,R102
+A-BE-2,A-BE,Basic Electrical,CSE-A,Dr. Suresh Pillai,Tue,11:00,1,R102
+A-BE-3,A-BE,Basic Electrical,CSE-A,Dr. Suresh Pillai,Wed,11:00,1,R101
+A-DS-1,A-DS,Data Structures,CSE-A,Dr. Meera Iyer,Wed,13:00,1,R102
+A-DS-2,A-DS,Data Structures,CSE-A,Dr. Meera Iyer,Mon,10:00,1,R102
+A-DS-3,A-DS,Data Structures,CSE-A,Dr. Meera Iyer,Thu,13:00,1,R101
+A-DSL-1,A-DSL,Data Structures Lab,CSE-A,Dr. Meera Iyer,Thu,14:00,2,LAB2
+A-LA-1,A-LA,Linear Algebra,CSE-A,Dr. Arjun Rao,Fri,13:00,1,R102
+A-LA-2,A-LA,Linear Algebra,CSE-A,Dr. Arjun Rao,Mon,13:00,1,R101
+A-LA-3,A-LA,Linear Algebra,CSE-A,Dr. Arjun Rao,Tue,10:00,1,R102
+A-PY-1,A-PY,Python Programming,CSE-A,Prof. Kavya Menon,Tue,13:00,1,R101
+A-PY-2,A-PY,Python Programming,CSE-A,Prof. Kavya Menon,Fri,15:00,1,R102
+A-PY-3,A-PY,Python Programming,CSE-A,Prof. Kavya Menon,Mon,11:00,1,R101
+B-DS-1,B-DS,Data Structures,CSE-B,Dr. Rahul Nair,Wed,15:00,1,R102
+B-DS-2,B-DS,Data Structures,CSE-B,Dr. Rahul Nair,Fri,13:00,1,R101
+B-DS-3,B-DS,Data Structures,CSE-B,Dr. Rahul Nair,Tue,14:00,1,R102
+B-LA-1,B-LA,Linear Algebra,CSE-B,Dr. Arjun Rao,Thu,13:00,1,R102
+B-LA-2,B-LA,Linear Algebra,CSE-B,Dr. Arjun Rao,Wed,14:00,1,R101
+B-LA-3,B-LA,Linear Algebra,CSE-B,Dr. Arjun Rao,Fri,14:00,1,R101
+B-PH-1,B-PH,Engineering Physics,CSE-B,Dr. Lakshmi Das,Fri,11:00,1,R102
+B-PH-2,B-PH,Engineering Physics,CSE-B,Dr. Lakshmi Das,Thu,11:00,1,R101
+B-PH-3,B-PH,Engineering Physics,CSE-B,Dr. Lakshmi Das,Tue,13:00,1,R102
+B-PY-1,B-PY,Python Programming,CSE-B,Prof. Kavya Menon,Tue,11:00,1,R101
+B-PY-2,B-PY,Python Programming,CSE-B,Prof. Kavya Menon,Mon,13:00,1,R102
+B-PY-3,B-PY,Python Programming,CSE-B,Prof. Kavya Menon,Thu,10:00,1,R102
+B-PYL-1,B-PYL,Python Lab,CSE-B,Prof. Kavya Menon,Mon,14:00,2,LAB2
+C-DE-1,C-DE,Digital Electronics,ECE-A,Dr. Suresh Pillai,Tue,13:00,1,R201
+C-DE-2,C-DE,Digital Electronics,ECE-A,Dr. Suresh Pillai,Wed,13:00,1,R101
+C-DE-3,C-DE,Digital Electronics,ECE-A,Dr. Suresh Pillai,Mon,13:00,1,R201
+C-DEL-1,C-DEL,Digital Electronics Lab,ECE-A,Dr. Vikram Sethi,Fri,13:00,2,LAB1
+C-MA-1,C-MA,Calculus,ECE-A,Dr. Arjun Rao,Thu,14:00,1,R102
+C-MA-2,C-MA,Calculus,ECE-A,Dr. Arjun Rao,Mon,14:00,1,R201
+C-MA-3,C-MA,Calculus,ECE-A,Dr. Arjun Rao,Tue,11:00,1,R201
+C-PH-1,C-PH,Engineering Physics,ECE-A,Dr. Lakshmi Das,Mon,11:00,1,R201
+C-PH-2,C-PH,Engineering Physics,ECE-A,Dr. Lakshmi Das,Wed,14:00,1,R201
+C-PH-3,C-PH,Engineering Physics,ECE-A,Dr. Lakshmi Das,Thu,13:00,1,R201
+C-SS-1,C-SS,Signals and Systems,ECE-A,Dr. Vikram Sethi,Thu,15:00,1,R102
+C-SS-2,C-SS,Signals and Systems,ECE-A,Dr. Vikram Sethi,Wed,11:00,1,R201
+C-SS-3,C-SS,Signals and Systems,ECE-A,Dr. Vikram Sethi,Fri,11:00,1,R201
